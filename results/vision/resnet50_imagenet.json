@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-26T09:48:12.146045+00:00",
+    "seed": [
+      20260401,
+      20260402,
+      20260403
+    ],
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "model_key": "resnet50",
+  "timm_name": "resnet50",
+  "dataset": "frgfm/imagenette (320px, shuffled 1000-image subset, 1000-class ImageNet-1K labels)",
+  "bn_folded": true,
+  "num_samples": 1000,
+  "elapsed_sec": 1427.65,
+  "results": [
+    {
+      "scheme": "fp16",
+      "bit_bits": 16,
+      "scope": "all",
+      "top1_mean": 88.4,
+      "top1_std": 0.0,
+      "top1_ci95": 0.0
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 6,
+      "scope": "all_52_conv_bn_folded",
+      "top1_mean": 66.2,
+      "top1_std": 0.0,
+      "top1_ci95": 0.0,
+      "per_seed": [
+        66.2
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 6,
+      "scope": "all_52_conv_bn_folded",
+      "top1_mean": 72.66666666666667,
+      "top1_std": 0.873689494805412,
+      "top1_ci95": 0.9886727354275435,
+      "per_seed": [
+        72.9,
+        71.7,
+        73.4
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 6,
+      "scope": "all_52_conv_bn_folded",
+      "top1_mean": 78.56666666666668,
+      "top1_std": 0.8504900548115395,
+      "top1_ci95": 0.9624200976935421,
+      "per_seed": [
+        77.7,
+        79.4,
+        78.6
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 6,
+      "scope": "all_52_conv_bn_folded",
+      "top1_mean": 78.36666666666666,
+      "top1_std": 0.8082903768654734,
+      "top1_ci95": 0.9146666666666637,
+      "per_seed": [
+        79.1,
+        77.5,
+        78.5
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 4,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 56.6,
+      "top1_std": 0.0,
+      "top1_ci95": 0.0,
+      "per_seed": [
+        56.6
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 4,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 38.96666666666667,
+      "top1_std": 1.096965511460288,
+      "top1_ci95": 1.2413333333333323,
+      "per_seed": [
+        39.6,
+        39.6,
+        37.7
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 4,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 58.03333333333333,
+      "top1_std": 0.7371114795831978,
+      "top1_ci95": 0.8341201618738403,
+      "per_seed": [
+        57.2,
+        58.3,
+        58.6
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 4,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 58.43333333333334,
+      "top1_std": 2.916047553338821,
+      "top1_ci95": 3.299818446184239,
+      "per_seed": [
+        61.8,
+        56.8,
+        56.7
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 3,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 1.9,
+      "top1_std": 0.0,
+      "top1_ci95": 0.0,
+      "per_seed": [
+        1.9
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 3,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 0.0,
+      "top1_std": 0.0,
+      "top1_ci95": 0.0,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 3,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 0.13333333333333333,
+      "top1_std": 0.23094010767585033,
+      "top1_ci95": 0.26133333333333336,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.4
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 3,
+      "scope": "layer2_to_layer4_d_ge_128",
+      "top1_mean": 0.13333333333333333,
+      "top1_std": 0.15275252316519466,
+      "top1_ci95": 0.17285575232288658,
+      "per_seed": [
+        0.0,
+        0.1,
+        0.3
+      ]
+    }
+  ]
+}

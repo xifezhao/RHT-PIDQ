@@ -1,0 +1,24 @@
+[2026-12-26 02:40:45] EVENT: session_created
+[2026-12-26 02:41:17] FILE: upload /content/rht_pidq_exp3.tar.gz
+[2026-12-26 02:44:57] FILE: download /content/experiments/results/vision/vit_b16_ckpt.json
+[2026-12-26 02:51:40] FILE: download /content/experiments/results/vision/vit_b16_ckpt.json
+[2026-12-26 02:58:54] FILE: download /content/experiments/results/vision/vit_b16_ckpt.json
+[2026-12-26 03:01:28] FILE: download /content/experiments/results/vision/vit_b16_ckpt.json
+[2026-12-26 03:12:20] FILE: ls /content/experiments/results/vision
+[2026-12-26 03:23:11] FILE: ls /content/experiments/results/vision
+[2026-12-26 03:23:37] FILE: download /content/experiments/results/vision/vit_b16_imagenet.json
+[2026-12-26 03:28:13] EXEC: import os, subprocess, sys, torch...
+[2026-12-26 03:39:31] FILE: download /content/experiments/results/vision/resnet50_ckpt.json
+[2026-12-26 03:58:25] EXEC: import os, subprocess, sys, yaml...
+[2026-12-26 03:59:04] FILE: download /content/results_resnet_vdd.tar.gz
+[2026-12-26 04:10:08] FILE: download /content/experiments/results/llm/qwen25_1_5b_ckpt.json
+[2026-12-26 04:20:45] FILE: ls /content/experiments/results/llm
+[2026-12-26 04:21:12] FILE: download /content/experiments/results/llm/qwen25_1_5b_ckpt.json
+[2026-12-26 04:31:43] FILE: ls /content/experiments/results/llm
+[2026-12-26 04:32:20] FILE: download /content/experiments/results/llm/qwen25_1_5b_wikitext2.json
+[2026-12-26 04:35:57] EXEC: import os, subprocess, sys, yaml...
+[2026-12-26 04:47:10] FILE: download /content/experiments/results/llm/qwen25_3b_ckpt.json
+[2026-12-26 04:57:47] FILE: download /content/experiments/results/llm/qwen25_3b_ckpt.json
+[2026-12-26 05:08:24] FILE: download /content/experiments/results/llm/qwen25_3b_ckpt.json
+[2026-12-26 05:17:09] FILE: ls /content/experiments/results/llm
+[2026-12-26 05:22:04] FILE: download /content/experiments/results/llm/qwen25_3b_wikitext2.json

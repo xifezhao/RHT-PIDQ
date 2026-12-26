@@ -1,0 +1,28 @@
+# Open-Access LLM Benchmarks: Qwen2.5-3B & Qwen2.5-1.5B (Zero-offload on T4 15GB)
+seeds: [20260401, 20260402, 20260403]
+delta_hoeff: 0.01
+context_length: 2048
+wikitext_dataset: Salesforce/wikitext
+wikitext_config: wikitext-2-raw-v1
+wikitext_split: test
+dtype: float16
+
+models:
+  qwen25_3b:
+    hf_id: Qwen/Qwen2.5-3B
+    bit_widths: [4, 3]
+    schemes: [fp16, det_int, full_prng, drive2, rht_pidq]
+    run_wikitext2: true
+    run_mmlu: true
+    mmlu_num_fewshot: 5
+    run_gsm8k: true
+    gsm8k_num_fewshot: 8
+    eval_batch_size: 8
+  qwen25_1_5b:
+    hf_id: Qwen/Qwen2.5-1.5B
+    bit_widths: [4, 3]
+    schemes: [fp16, det_int, full_prng, drive2, rht_pidq]
+    run_wikitext2: true
+    run_mmlu: false
+    run_gsm8k: false
+output_dir: results/llm

@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-25T17:37:40.539577+00:00",
+    "seed": 20260401,
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "dimension": 512,
+  "bit_width": 4,
+  "num_trials": 2000,
+  "depths": [
+    {
+      "depth": 1,
+      "relative_bias_l2": 0.005933306559564147,
+      "empirical_trace_variance": 64.40227868696537,
+      "normalized_mse": 0.07138750787077332
+    },
+    {
+      "depth": 2,
+      "relative_bias_l2": 0.00815843655002824,
+      "empirical_trace_variance": 131.30540668972537,
+      "normalized_mse": 0.15438758256600205
+    },
+    {
+      "depth": 4,
+      "relative_bias_l2": 0.013774570942292057,
+      "empirical_trace_variance": 267.5933515421543,
+      "normalized_mse": 0.33102001114707874
+    },
+    {
+      "depth": 8,
+      "relative_bias_l2": 0.0208798296641081,
+      "empirical_trace_variance": 597.1592346742809,
+      "normalized_mse": 0.761787405846302
+    },
+    {
+      "depth": 16,
+      "relative_bias_l2": 0.03249347739825222,
+      "empirical_trace_variance": 1654.2329161572793,
+      "normalized_mse": 1.8037122904787608
+    }
+  ]
+}

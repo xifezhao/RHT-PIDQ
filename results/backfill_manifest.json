@@ -1,0 +1,264 @@
+{
+  "dry_run": false,
+  "num_updates": 43,
+  "updates": [
+    {
+      "target": "PGFPlots block: % ---------------- b = 2 bits ----------------",
+      "old_value": "(64, 2.96e-02)\n    (128, 1.61e-02)\n    (256, 8.77e-03)\n    (512, 4.77e-03)\n    (1024, 2.57e-03)\n    (2048, 1.38e-03)\n    (4096, 7.38e-04)",
+      "new_value": "    (64, 2.96e-02)\n    (128, 1.61e-02)\n    (256, 8.77e-03)\n    (512, 4.77e-03)\n    (1024, 2.57e-03)\n    (2048, 1.38e-03)\n    (4096, 7.38e-04)",
+      "source_file": "results/theory/theorem1_mc.json"
+    },
+    {
+      "target": "PGFPlots block: % ---------------- b = 3 bits ----------------",
+      "old_value": "(64, 4.28e-03)\n    (128, 2.31e-03)\n    (256, 1.24e-03)\n    (512, 6.60e-04)\n    (1024, 3.50e-04)\n    (2048, 1.88e-04)\n    (4096, 9.96e-05)",
+      "new_value": "    (64, 4.28e-03)\n    (128, 2.31e-03)\n    (256, 1.24e-03)\n    (512, 6.60e-04)\n    (1024, 3.50e-04)\n    (2048, 1.88e-04)\n    (4096, 9.96e-05)",
+      "source_file": "results/theory/theorem1_mc.json"
+    },
+    {
+      "target": "PGFPlots block: % ---------------- b = 4 bits ----------------",
+      "old_value": "(64, 8.87e-04)\n    (128, 4.75e-04)\n    (256, 2.55e-04)\n    (512, 1.35e-04)\n    (1024, 7.20e-05)\n    (2048, 3.79e-05)\n    (4096, 2.01e-05)",
+      "new_value": "    (64, 8.87e-04)\n    (128, 4.75e-04)\n    (256, 2.55e-04)\n    (512, 1.35e-04)\n    (1024, 7.20e-05)\n    (2048, 3.79e-05)\n    (4096, 2.01e-05)",
+      "source_file": "results/theory/theorem1_mc.json"
+    },
+    {
+      "target": "PGFPlots block: % ---------------- d = 128 ----------------",
+      "old_value": "(2, 1.61e-02)\n    (3, 2.31e-03)\n    (4, 4.75e-04)\n    (5, 1.10e-04)\n    (6, 2.66e-05)\n    (8, 1.64e-06)",
+      "new_value": "    (2, 1.61e-02)\n    (3, 2.31e-03)\n    (4, 4.75e-04)\n    (5, 1.10e-04)\n    (6, 2.66e-05)\n    (8, 1.64e-06)",
+      "source_file": "results/theory/theorem1_mc.json"
+    },
+    {
+      "target": "PGFPlots block: % ---------------- d = 512 ----------------",
+      "old_value": "(2, 4.77e-03)\n    (3, 6.60e-04)\n    (4, 1.35e-04)\n    (5, 3.13e-05)\n    (6, 7.60e-06)\n    (8, 4.63e-07)",
+      "new_value": "    (2, 4.77e-03)\n    (3, 6.60e-04)\n    (4, 1.35e-04)\n    (5, 3.13e-05)\n    (6, 7.60e-06)\n    (8, 4.63e-07)",
+      "source_file": "results/theory/theorem1_mc.json"
+    },
+    {
+      "target": "PGFPlots block: % ---------------- d = 2048 ----------------",
+      "old_value": "(2, 1.38e-03)\n    (3, 1.88e-04)\n    (4, 3.79e-05)\n    (5, 8.83e-06)\n    (6, 2.12e-06)\n    (8, 1.30e-07)",
+      "new_value": "    (2, 1.38e-03)\n    (3, 1.88e-04)\n    (4, 3.79e-05)\n    (5, 8.83e-06)\n    (6, 2.12e-06)\n    (8, 1.30e-07)",
+      "source_file": "results/theory/theorem1_mc.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=4 det_int",
+      "old_value": "$1.55 \\times 10^{0}$",
+      "new_value": "$1.55 \\times 10^{0}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=4 full_prng",
+      "old_value": "$8.52 \\times 10^{-1}$",
+      "new_value": "$8.52 \\times 10^{-1}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=4 drive2",
+      "old_value": "$7.27 \\times 10^{-2}$",
+      "new_value": "$7.27 \\times 10^{-2}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=4 rht_pidq",
+      "old_value": "\\textbf{7.29} $\\bm{\\times 10^{-2}}$",
+      "new_value": "\\textbf{7.29} $\\bm{\\times 10^{-2}}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=3 det_int",
+      "old_value": "$9.79 \\times 10^{0}$",
+      "new_value": "$9.79 \\times 10^{0}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=3 full_prng",
+      "old_value": "$4.15 \\times 10^{0}$",
+      "new_value": "$4.15 \\times 10^{0}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=3 drive2",
+      "old_value": "$3.58 \\times 10^{-1}$",
+      "new_value": "$3.58 \\times 10^{-1}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=3 rht_pidq",
+      "old_value": "\\textbf{3.57} $\\bm{\\times 10^{-1}}$",
+      "new_value": "\\textbf{3.57} $\\bm{\\times 10^{-1}}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=2 det_int",
+      "old_value": "$8.99 \\times 10^{1}$",
+      "new_value": "$8.99 \\times 10^{1}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=2 full_prng",
+      "old_value": "$3.00 \\times 10^{1}$",
+      "new_value": "$3.00 \\times 10^{1}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=2 drive2",
+      "old_value": "$4.94 \\times 10^{0}$",
+      "new_value": "$4.94 \\times 10^{0}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:accelerator_pareto_table NMSE b=2 rht_pidq",
+      "old_value": "\\textbf{2.60} $\\bm{\\times 10^{0}}$",
+      "new_value": "\\textbf{2.60} $\\bm{\\times 10^{0}}$",
+      "source_file": "results/gemm/gemm_nmse_d1024.json"
+    },
+    {
+      "target": "tab:yosys_rtl_table det_int",
+      "old_value": "$256$ & $0$ & $1.41$ & $256$ & $4.00$ & $0.35\\times$",
+      "new_value": "$256$ & $0$ & $1.41$ & $256$ & $4.00$ & $0.35\\times$",
+      "source_file": "results/rtl/yosys_synth_summary.json"
+    },
+    {
+      "target": "tab:yosys_rtl_table full_prng",
+      "old_value": "$12\\,886$ & $10\\,582$ & $29.41$ & $2\\,304$ & $36.00$ & $3.14\\times$",
+      "new_value": "$12\\,886$ & $10\\,582$ & $29.41$ & $2\\,304$ & $36.00$ & $3.14\\times$",
+      "source_file": "results/rtl/yosys_synth_summary.json"
+    },
+    {
+      "target": "tab:yosys_rtl_table drive2",
+      "old_value": "$28\\,096$ & $23\\,744$ & $63.74$ & $4\\,352$ & $68.00$ & $5.93\\times$",
+      "new_value": "$28\\,096$ & $23\\,744$ & $63.74$ & $4\\,352$ & $68.00$ & $5.93\\times$",
+      "source_file": "results/rtl/yosys_synth_summary.json"
+    },
+    {
+      "target": "tab:yosys_rtl_table rht_pidq",
+      "old_value": "$\\bm{30\\,073}$ & $\\bm{29\\,339}$ & $\\bm{52.97}$ & $\\bm{734}$ & $\\bm{11.47}$ & $\\bm{1.00\\times}$",
+      "new_value": "$\\bm{30\\,073}$ & $\\bm{29\\,339}$ & $\\bm{52.97}$ & $\\bm{734}$ & $\\bm{11.47}$ & $\\bm{1.00\\times}$",
+      "source_file": "results/rtl/yosys_synth_summary.json"
+    },
+    {
+      "target": "tab:application_accuracy_table FP16",
+      "old_value": "$9.28$ & $8.68$ & $8.06$ & $88.60$ & $88.40$ & $88.40$",
+      "new_value": "$9.28$ & $8.68$ & $8.06$ & $88.60$ & $88.40$ & $88.40$",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W6A6 det_int",
+      "old_value": "--- & --- & --- & $88.00$ & --- & $66.20$",
+      "new_value": "--- & --- & --- & $88.00$ & --- & $66.20$",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W6A6 full_prng",
+      "old_value": "--- & --- & --- & $89.20 \\pm 0.40$ & --- & $72.67 \\pm 0.87$",
+      "new_value": "--- & --- & --- & $89.20 \\pm 0.40$ & --- & $72.67 \\pm 0.87$",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W6A6 drive2",
+      "old_value": "--- & --- & --- & $88.70 \\pm 0.20$ & --- & $78.57 \\pm 0.85$",
+      "new_value": "--- & --- & --- & $88.70 \\pm 0.20$ & --- & $78.57 \\pm 0.85$",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W6A6 rht_pidq",
+      "old_value": "--- & --- & --- & \\textbf{88.97} $\\bm{\\pm}$ \\textbf{0.12} & --- & \\textbf{78.37} $\\bm{\\pm}$ \\textbf{0.81}",
+      "new_value": "--- & --- & --- & \\textbf{88.97} $\\bm{\\pm}$ \\textbf{0.12} & --- & \\textbf{78.37} $\\bm{\\pm}$ \\textbf{0.81}",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W5A5 det_int",
+      "old_value": "--- & --- & --- & $86.70$ & --- & ---",
+      "new_value": "--- & --- & --- & $86.70$ & --- & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W5A5 full_prng",
+      "old_value": "--- & --- & --- & $87.10 \\pm 0.95$ & --- & ---",
+      "new_value": "--- & --- & --- & $87.10 \\pm 0.95$ & --- & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W5A5 drive2",
+      "old_value": "--- & --- & --- & $88.93 \\pm 0.25$ & --- & ---",
+      "new_value": "--- & --- & --- & $88.93 \\pm 0.25$ & --- & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W5A5 rht_pidq",
+      "old_value": "--- & --- & --- & \\textbf{89.03} $\\bm{\\pm}$ \\textbf{0.06} & --- & ---",
+      "new_value": "--- & --- & --- & \\textbf{89.03} $\\bm{\\pm}$ \\textbf{0.06} & --- & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W4A4 det_int",
+      "old_value": "$17\\,480.91$ & $54.01$ & $53\\,805.26$ & $72.40$ & $56.60$ & ---",
+      "new_value": "$17\\,480.91$ & $54.01$ & $53\\,805.26$ & $72.40$ & $56.60$ & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W4A4 full_prng",
+      "old_value": "$1.71 \\times 10^5$ & $9\\,348.17$ & $\\infty$ & $40.40 \\pm 1.40$ & $38.97 \\pm 1.10$ & ---",
+      "new_value": "$1.71 \\times 10^5$ & $9\\,348.17$ & $\\infty$ & $40.40 \\pm 1.40$ & $38.97 \\pm 1.10$ & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W4A4 drive2",
+      "old_value": "$18.24$ & $81.47$ & $6\\,941.74$ & $87.23 \\pm 0.81$ & $58.03 \\pm 0.74$ & ---",
+      "new_value": "$18.24$ & $81.47$ & $6\\,941.74$ & $87.23 \\pm 0.81$ & $58.03 \\pm 0.74$ & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W4A4 rht_pidq",
+      "old_value": "\\textbf{18.50} & \\textbf{76.40} & \\textbf{6\\,749.42} & \\textbf{87.37} $\\bm{\\pm}$ \\textbf{0.47} & \\textbf{58.43} $\\bm{\\pm}$ \\textbf{2.92} & ---",
+      "new_value": "\\textbf{18.50} & \\textbf{76.40} & \\textbf{6\\,749.42} & \\textbf{87.37} $\\bm{\\pm}$ \\textbf{0.47} & \\textbf{58.43} $\\bm{\\pm}$ \\textbf{2.92} & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W3A3 det_int",
+      "old_value": "$> 3.1 \\times 10^6$ & $6\\,755.41$ & $> 4.7 \\times 10^6$ & $0.00$ & $1.90$ & ---",
+      "new_value": "$> 3.1 \\times 10^6$ & $6\\,755.41$ & $> 4.7 \\times 10^6$ & $0.00$ & $1.90$ & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W3A3 full_prng",
+      "old_value": "$> 7.5 \\times 10^6$ & $26\\,157.49$ & $\\infty$ & $0.07 \\pm 0.12$ & $0.00 \\pm 0.00$ & ---",
+      "new_value": "$> 7.5 \\times 10^6$ & $26\\,157.49$ & $\\infty$ & $0.07 \\pm 0.12$ & $0.00 \\pm 0.00$ & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W3A3 drive2",
+      "old_value": "$1.25 \\times 10^5$ & $29\\,506.10$ & $> 9.5 \\times 10^7$ & $10.60 \\pm 1.42$ & $0.13 \\pm 0.23$ & ---",
+      "new_value": "$1.25 \\times 10^5$ & $29\\,506.10$ & $> 9.5 \\times 10^7$ & $10.60 \\pm 1.42$ & $0.13 \\pm 0.23$ & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:application_accuracy_table W3A3 rht_pidq",
+      "old_value": "\\textbf{1.30} $\\bm{\\times 10^5}$ & \\textbf{29\\,260.83} & $\\bm{> 1.2 \\times 10^8}$ & \\textbf{11.27} $\\bm{\\pm}$ \\textbf{1.29} & \\textbf{0.13} $\\bm{\\pm}$ \\textbf{0.15} & ---",
+      "new_value": "\\textbf{1.30} $\\bm{\\times 10^5}$ & \\textbf{29\\,260.83} & $\\bm{> 1.2 \\times 10^8}$ & \\textbf{11.27} $\\bm{\\pm}$ \\textbf{1.29} & \\textbf{0.13} $\\bm{\\pm}$ \\textbf{0.15} & ---",
+      "source_file": "results/llm/qwen25_1_5b_wikitext2.json, results/llm/tinyllama_1_1b_wikitext2.json, results/llm/qwen25_3b_wikitext2.json, results/vision/vit_b16_imagenet.json, results/vision/resnet50_imagenet.json"
+    },
+    {
+      "target": "tab:voltage_scaling_resilience det_int",
+      "old_value": "$72.6\\%$ & $52.4\\%$ & $21.4\\%$ & $0.2\\%$ & $0.3\\%$ & $1.80 \\times 10^{4}$ & $1.58 \\times 10^{4}$ & $4.81 \\times 10^{4}$ & $3.99 \\times 10^{5}$ & $1.04 \\times 10^{6}$",
+      "new_value": "$72.6\\%$ & $52.4\\%$ & $21.4\\%$ & $0.2\\%$ & $0.3\\%$ & $1.80 \\times 10^{4}$ & $1.58 \\times 10^{4}$ & $4.81 \\times 10^{4}$ & $3.99 \\times 10^{5}$ & $1.04 \\times 10^{6}$",
+      "source_file": "results/faults/voltage_droop_behavioral.json, results/faults/ber_sweep.json"
+    },
+    {
+      "target": "tab:voltage_scaling_resilience full_prng",
+      "old_value": "$42.6\\%$ & $15.2\\%$ & $2.0\\%$ & $0.0\\%$ & $0.0\\%$ & $1.49 \\times 10^{5}$ & $1.61 \\times 10^{5}$ & $1.75 \\times 10^{5}$ & $4.64 \\times 10^{5}$ & $7.92 \\times 10^{5}$",
+      "new_value": "$42.6\\%$ & $15.2\\%$ & $2.0\\%$ & $0.0\\%$ & $0.0\\%$ & $1.49 \\times 10^{5}$ & $1.61 \\times 10^{5}$ & $1.75 \\times 10^{5}$ & $4.64 \\times 10^{5}$ & $7.92 \\times 10^{5}$",
+      "source_file": "results/faults/voltage_droop_behavioral.json, results/faults/ber_sweep.json"
+    },
+    {
+      "target": "tab:voltage_scaling_resilience drive2",
+      "old_value": "$89.0\\%$ & $86.6\\%$ & $83.8\\%$ & $53.6\\%$ & $60.2\\%$ & $15.86$ & $15.92$ & $17.73$ & $35.18$ & $129.96$",
+      "new_value": "$89.0\\%$ & $86.6\\%$ & $83.8\\%$ & $53.6\\%$ & $60.2\\%$ & $15.86$ & $15.92$ & $17.73$ & $35.18$ & $129.96$",
+      "source_file": "results/faults/voltage_droop_behavioral.json, results/faults/ber_sweep.json"
+    },
+    {
+      "target": "tab:voltage_scaling_resilience rht_pidq",
+      "old_value": "$\\bm{88.2\\%}$ & $\\bm{87.2\\%}$ & $\\bm{82.8\\%}$ & $\\bm{56.0\\%}$ & $\\bm{63.5\\%}$ & $\\bm{16.20}$ & $\\bm{16.29}$ & $\\bm{18.26}$ & $\\bm{35.86}$ & $\\bm{142.28}$",
+      "new_value": "$\\bm{88.2\\%}$ & $\\bm{87.2\\%}$ & $\\bm{82.8\\%}$ & $\\bm{56.0\\%}$ & $\\bm{63.5\\%}$ & $\\bm{16.20}$ & $\\bm{16.29}$ & $\\bm{18.26}$ & $\\bm{35.86}$ & $\\bm{142.28}$",
+      "source_file": "results/faults/voltage_droop_behavioral.json, results/faults/ber_sweep.json"
+    }
+  ]
+}

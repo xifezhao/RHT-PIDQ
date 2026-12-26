@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-26T02:02:12.088503+00:00",
+    "seed": null,
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "tool": "yosys-open-source-generic-cmos",
+  "lanes": 64,
+  "bit_width": 4,
+  "rtl_simulation_passed": true,
+  "rtl_simulation_output": "RTL_VERIFY_PASS: 1000 M31 EAC checks + BPE RNE checks PASSED (0 errors)\n/content/experiments/src/rht_pidq/rtl/tb_rtl_verify.sv:79: $finish called at 1026000 (1ps)",
+  "results": [
+    {
+      "scheme": "det_int",
+      "module": "baseline_det_int",
+      "lanes": 64,
+      "bit_width": 4,
+      "flip_flops": 256,
+      "num_cells": 256,
+      "nand2_equiv_gates": 1408.0,
+      "kge": 1.408,
+      "source_json": "/content/experiments/results/rtl/baseline_det_int_L64_B4.json"
+    },
+    {
+      "scheme": "full_prng",
+      "module": "baseline_full_prng",
+      "lanes": 64,
+      "bit_width": 4,
+      "flip_flops": 2304,
+      "num_cells": 12886,
+      "nand2_equiv_gates": 29409.5,
+      "kge": 29.41,
+      "source_json": "/content/experiments/results/rtl/baseline_full_prng_L64_B4.json"
+    },
+    {
+      "scheme": "drive2",
+      "module": "baseline_drive2",
+      "lanes": 64,
+      "bit_width": 4,
+      "flip_flops": 4352,
+      "num_cells": 28096,
+      "nand2_equiv_gates": 63744.0,
+      "kge": 63.744,
+      "source_json": "/content/experiments/results/rtl/baseline_drive2_L64_B4.json"
+    },
+    {
+      "scheme": "rht_pidq",
+      "module": "rht_pidq_encoder",
+      "lanes": 64,
+      "bit_width": 4,
+      "flip_flops": 734,
+      "num_cells": 30073,
+      "nand2_equiv_gates": 52970.5,
+      "kge": 52.971,
+      "source_json": "/content/experiments/results/rtl/rht_pidq_encoder_L64_B4.json"
+    }
+  ],
+  "submodules": {
+    "bpe_folded_unit": {
+      "num_cells": 399,
+      "num_wires": 348,
+      "flip_flops": 32,
+      "nand2_equiv_gates": 801.0,
+      "kge": 0.801,
+      "cells_by_type": {
+        "$_AND_": 58,
+        "$_DFF_PN0_": 32,
+        "$_MUX_": 34,
+        "$_NAND_": 62,
+        "$_NOR_": 5,
+        "$_NOT_": 33,
+        "$_OR_": 68,
+        "$_XNOR_": 46,
+        "$_XOR_": 61
+      }
+    },
+    "m31_eac_dither_lane": {
+      "num_cells": 919,
+      "num_wires": 879,
+      "flip_flops": 0,
+      "nand2_equiv_gates": 1557.0,
+      "kge": 1.557,
+      "cells_by_type": {
+        "$_AND_": 186,
+        "$_NAND_": 319,
+        "$_NOR_": 14,
+        "$_NOT_": 5,
+        "$_OR_": 45,
+        "$_XNOR_": 53,
+        "$_XOR_": 297
+      }
+    }
+  }
+}

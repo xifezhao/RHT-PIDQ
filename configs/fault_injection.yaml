@@ -1,0 +1,24 @@
+# Fault-Injection & Behavioral Voltage-Scaling Resilience (Open-Access Scheme 2)
+seeds: [20260401, 20260402, 20260403]
+delta_hoeff: 0.01
+bit_width: 4
+schemes: [det_int, full_prng, drive2, rht_pidq]
+
+ber_sweep:
+  rates: [0.0, 1.0e-6, 1.0e-5, 1.0e-4, 5.0e-4, 1.0e-3, 5.0e-3, 1.0e-2]
+  target: pipeline_registers
+  llm_hf_id: Qwen/Qwen2.5-3B
+  context_length: 2048
+
+voltage_scaling_behavioral:
+  vdd_nominal: 0.90
+  vth: 0.32
+  alpha: 1.3
+  vdd_sweep: [0.90, 0.86, 0.84, 0.82, 0.80, 0.78, 0.76, 0.74, 0.72, 0.70, 0.68]
+  droop_fraction: 0.15
+  vit_timm_name: vit_base_patch16_224
+  hf_dataset: frgfm/imagenette
+  hf_config: 320px
+  max_vision_samples: null
+
+output_dir: results/faults

@@ -1,0 +1,16 @@
+# Accelerator-level 1024x1024 GEMM NMSE Benchmark (Table III NMSE column)
+seeds: [20260401, 20260402, 20260403, 20260404, 20260405]
+dimension: 1024
+m_rows: 1024
+n_cols: 1024
+delta_hoeff: 0.01
+bit_widths: [4, 3, 2]
+schemes: [det_int, full_prng, drive2, rht_pidq]
+# Realistic Transformer-like heavy-tailed outlier activation distribution
+activation_profile:
+  base_std: 1.0
+  outlier_fraction: 0.001
+  outlier_scale: 35.0
+weight_profile:
+  std: 0.05
+output_dir: results/gemm

@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-26T10:08:18.838388+00:00",
+    "seed": [
+      20260401
+    ],
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "model_key": "tinyllama_1_1b",
+  "hf_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "context_length": 2048,
+  "num_chunks": 32,
+  "elapsed_sec": 1206.69,
+  "results": [
+    {
+      "scheme": "fp16",
+      "bit_bits": 16,
+      "wikitext2_ppl_mean": 8.67903964050003,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        8.67903964050003
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 54.00877404752629,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        54.00877404752629
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 9348.168382426506,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        9348.168382426506
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 81.47435241081563,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        81.47435241081563
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 76.40332939318657,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        76.40332939318657
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 6755.405490902286,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        6755.405490902286
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 26157.48849006594,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        26157.48849006594
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 29506.101414908837,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        29506.101414908837
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 29260.829284462012,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        29260.829284462012
+      ]
+    }
+  ]
+}

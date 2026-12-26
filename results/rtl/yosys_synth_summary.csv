@@ -1,0 +1,5 @@
+scheme,module,lanes,bit_width,flip_flops,num_cells,nand2_equiv_gates,kge,source_json
+det_int,baseline_det_int,64,4,256,256,1408.0,1.408,/content/experiments/results/rtl/baseline_det_int_L64_B4.json
+full_prng,baseline_full_prng,64,4,2304,12886,29409.5,29.41,/content/experiments/results/rtl/baseline_full_prng_L64_B4.json
+drive2,baseline_drive2,64,4,4352,28096,63744.0,63.744,/content/experiments/results/rtl/baseline_drive2_L64_B4.json
+rht_pidq,rht_pidq_encoder,64,4,734,30073,52970.5,52.971,/content/experiments/results/rtl/rht_pidq_encoder_L64_B4.json

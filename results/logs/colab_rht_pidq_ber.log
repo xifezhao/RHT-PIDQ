@@ -1,0 +1,7 @@
+[2026-12-26 05:22:42] EVENT: session_created
+[2026-12-26 05:22:44] FILE: upload /content/rht_pidq_exp3.tar.gz
+[2026-12-26 05:33:20] FILE: download /content/experiments/results/faults/ber_sweep_ckpt.json
+[2026-12-26 05:43:46] FILE: download /content/experiments/results/faults/ber_sweep_ckpt.json
+[2026-12-26 05:54:11] FILE: download /content/experiments/results/faults/ber_sweep_ckpt.json
+[2026-12-26 05:59:50] EXEC: import os, subprocess, sys, yaml...
+[2026-12-26 06:00:26] FILE: download /content/experiments/results/faults/ber_sweep.json

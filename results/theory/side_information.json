@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-25T17:37:40.541791+00:00",
+    "seed": 20260401,
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "rows": [
+    {
+      "d": 128,
+      "b_side_bits": 80,
+      "amortized_bits_per_coord": 0.625,
+      "relative_overhead_pct_b4": 15.625
+    },
+    {
+      "d": 256,
+      "b_side_bits": 80,
+      "amortized_bits_per_coord": 0.3125,
+      "relative_overhead_pct_b4": 7.8125
+    },
+    {
+      "d": 512,
+      "b_side_bits": 80,
+      "amortized_bits_per_coord": 0.15625,
+      "relative_overhead_pct_b4": 3.9062
+    },
+    {
+      "d": 1024,
+      "b_side_bits": 80,
+      "amortized_bits_per_coord": 0.078125,
+      "relative_overhead_pct_b4": 1.9531
+    },
+    {
+      "d": 2048,
+      "b_side_bits": 80,
+      "amortized_bits_per_coord": 0.039062,
+      "relative_overhead_pct_b4": 0.9766
+    },
+    {
+      "d": 4096,
+      "b_side_bits": 80,
+      "amortized_bits_per_coord": 0.019531,
+      "relative_overhead_pct_b4": 0.4883
+    }
+  ]
+}

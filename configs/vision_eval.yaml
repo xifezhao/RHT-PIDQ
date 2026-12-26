@@ -1,0 +1,21 @@
+# Vision Architecture Benchmarks: ViT-B/16 & ResNet-50 on Imagenette (ImageNet-1K 10-class Val Subset)
+seeds: [20260401, 20260402, 20260403]
+delta_hoeff: 0.01
+batch_size: 64
+num_workers: 4
+dataset:
+  source: imagenette
+  hf_name: frgfm/imagenette
+  hf_config: 320px
+  split: validation
+  max_samples: null  # full 3,925 validation images
+models:
+  vit_b16:
+    timm_name: vit_base_patch16_224
+    bit_widths: [4, 3, 5, 6, 8]
+    schemes: [fp16, det_int, full_prng, drive2, rht_pidq]
+  resnet50:
+    timm_name: resnet50
+    bit_widths: [4, 3]
+    schemes: [fp16, det_int, full_prng, drive2, rht_pidq]
+output_dir: results/vision

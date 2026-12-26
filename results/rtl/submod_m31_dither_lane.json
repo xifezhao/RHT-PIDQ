@@ -1,0 +1,45 @@
+{
+   "creator": "Yosys 0.33 (git sha1 2584903a060)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\m31_eac_dither_lane": {
+         "num_wires":         879,
+         "num_wire_bits":     1057,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         919,
+         "num_cells_by_type": {
+            "$_AND_": 186,
+            "$_NAND_": 319,
+            "$_NOR_": 14,
+            "$_NOT_": 5,
+            "$_OR_": 45,
+            "$_XNOR_": 53,
+            "$_XOR_": 297
+         }
+      }
+   },
+      "design": {
+         "num_wires":         879,
+         "num_wire_bits":     1057,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         919,
+         "num_cells_by_type": {
+            "$_AND_": 186,
+            "$_NAND_": 319,
+            "$_NOR_": 14,
+            "$_NOT_": 5,
+            "$_OR_": 45,
+            "$_XNOR_": 53,
+            "$_XOR_": 297
+         }
+      }
+}
+

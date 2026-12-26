@@ -1,0 +1,713 @@
+{
+   "creator": "Yosys 0.33 (git sha1 2584903a060)",
+   "invocation": "stat -json ",
+   "modules": {
+      "$paramod$0d3e9576d7aead746bff52d660d3416ebce46a97\\m31_eac_dither_lane": {
+         "num_wires":         530,
+         "num_wire_bits":     738,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         569,
+         "num_cells_by_type": {
+            "$_AND_": 177,
+            "$_NAND_": 140,
+            "$_NOR_": 25,
+            "$_NOT_": 2,
+            "$_OR_": 27,
+            "$_XNOR_": 43,
+            "$_XOR_": 155
+         }
+      },
+      "$paramod$1069c89ec35c0ef0c6af6f5d39ab845cf45dc655\\m31_eac_dither_lane": {
+         "num_wires":         300,
+         "num_wire_bits":     508,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         339,
+         "num_cells_by_type": {
+            "$_AND_": 127,
+            "$_NAND_": 96,
+            "$_NOR_": 2,
+            "$_OR_": 13,
+            "$_XNOR_": 15,
+            "$_XOR_": 86
+         }
+      },
+      "$paramod$22d80b4a947ea9407c879f2e8afc1e3ba38395ee\\m31_eac_dither_lane": {
+         "num_wires":         883,
+         "num_wire_bits":     1061,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         923,
+         "num_cells_by_type": {
+            "$_AND_": 187,
+            "$_MUX_": 1,
+            "$_NAND_": 322,
+            "$_NOR_": 14,
+            "$_NOT_": 5,
+            "$_OR_": 44,
+            "$_XNOR_": 53,
+            "$_XOR_": 297
+         }
+      },
+      "$paramod$2dab543d69a37257537f82f0837aa03d8d0dbf09\\m31_eac_dither_lane": {
+         "num_wires":         559,
+         "num_wire_bits":     737,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         599,
+         "num_cells_by_type": {
+            "$_AND_": 180,
+            "$_NAND_": 149,
+            "$_NOR_": 13,
+            "$_NOT_": 1,
+            "$_OR_": 29,
+            "$_XNOR_": 39,
+            "$_XOR_": 188
+         }
+      },
+      "$paramod$327f913e43a5ca3b1f0983cc28e8b94c2bfdd6c0\\m31_eac_dither_lane": {
+         "num_wires":         560,
+         "num_wire_bits":     768,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         599,
+         "num_cells_by_type": {
+            "$_AND_": 188,
+            "$_NAND_": 150,
+            "$_NOR_": 12,
+            "$_NOT_": 2,
+            "$_OR_": 21,
+            "$_XNOR_": 31,
+            "$_XOR_": 195
+         }
+      },
+      "$paramod$34815093fdc6b67656474f9a46b9aae43f130b90\\m31_eac_dither_lane": {
+         "num_wires":         808,
+         "num_wire_bits":     1016,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         847,
+         "num_cells_by_type": {
+            "$_AND_": 187,
+            "$_MUX_": 1,
+            "$_NAND_": 232,
+            "$_NOR_": 40,
+            "$_NOT_": 1,
+            "$_OR_": 69,
+            "$_XNOR_": 103,
+            "$_XOR_": 214
+         }
+      },
+      "$paramod$437b5c5e2314e85fccd588d40ade4e4ba14863ca\\m31_eac_dither_lane": {
+         "num_wires":         722,
+         "num_wire_bits":     900,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         762,
+         "num_cells_by_type": {
+            "$_AND_": 129,
+            "$_NAND_": 232,
+            "$_NOR_": 14,
+            "$_NOT_": 4,
+            "$_OR_": 95,
+            "$_XNOR_": 104,
+            "$_XOR_": 184
+         }
+      },
+      "$paramod$43d069241ee583812dbf421abbb6e6a50e162a99\\m31_eac_dither_lane": {
+         "num_wires":         522,
+         "num_wire_bits":     730,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         561,
+         "num_cells_by_type": {
+            "$_AND_": 174,
+            "$_NAND_": 137,
+            "$_NOR_": 26,
+            "$_NOT_": 2,
+            "$_OR_": 22,
+            "$_XNOR_": 45,
+            "$_XOR_": 155
+         }
+      },
+      "$paramod$44a24344856b76e75177af169ea34c5868a9b8e1\\m31_eac_dither_lane": {
+         "num_wires":         883,
+         "num_wire_bits":     1061,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         923,
+         "num_cells_by_type": {
+            "$_AND_": 187,
+            "$_MUX_": 2,
+            "$_NAND_": 318,
+            "$_NOR_": 18,
+            "$_NOT_": 6,
+            "$_OR_": 46,
+            "$_XNOR_": 50,
+            "$_XOR_": 296
+         }
+      },
+      "$paramod$4c2c658d2dc22a110ff3de5dcbca3fe7a280af9b\\m31_eac_dither_lane": {
+         "num_wires":         560,
+         "num_wire_bits":     738,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         600,
+         "num_cells_by_type": {
+            "$_AND_": 176,
+            "$_NAND_": 149,
+            "$_NOR_": 12,
+            "$_NOT_": 5,
+            "$_OR_": 33,
+            "$_XNOR_": 41,
+            "$_XOR_": 184
+         }
+      },
+      "$paramod$5224204cf66afc5f0cf7bdce5ff291931dda744a\\m31_eac_dither_lane": {
+         "num_wires":         872,
+         "num_wire_bits":     1050,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         912,
+         "num_cells_by_type": {
+            "$_AND_": 184,
+            "$_MUX_": 3,
+            "$_NAND_": 314,
+            "$_NOR_": 15,
+            "$_NOT_": 4,
+            "$_OR_": 48,
+            "$_XNOR_": 51,
+            "$_XOR_": 293
+         }
+      },
+      "$paramod$5e0d09e99a2541543de5b4afbdfecf2b68306431\\m31_eac_dither_lane": {
+         "num_wires":         665,
+         "num_wire_bits":     873,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         704,
+         "num_cells_by_type": {
+            "$_AND_": 181,
+            "$_MUX_": 1,
+            "$_NAND_": 197,
+            "$_NOR_": 12,
+            "$_NOT_": 2,
+            "$_OR_": 55,
+            "$_XNOR_": 73,
+            "$_XOR_": 183
+         }
+      },
+      "$paramod$6053fe8c9d382efb92049137cb3dfd1b47cffb06\\m31_eac_dither_lane": {
+         "num_wires":         716,
+         "num_wire_bits":     894,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         756,
+         "num_cells_by_type": {
+            "$_AND_": 186,
+            "$_NAND_": 202,
+            "$_NOR_": 39,
+            "$_NOT_": 1,
+            "$_OR_": 36,
+            "$_XNOR_": 73,
+            "$_XOR_": 219
+         }
+      },
+      "$paramod$68d1375437c7ce0022e0a0e5109a80d39bbac5a8\\m31_eac_dither_lane": {
+         "num_wires":         553,
+         "num_wire_bits":     731,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         593,
+         "num_cells_by_type": {
+            "$_AND_": 180,
+            "$_NAND_": 150,
+            "$_NOR_": 11,
+            "$_NOT_": 1,
+            "$_OR_": 25,
+            "$_XNOR_": 33,
+            "$_XOR_": 193
+         }
+      },
+      "$paramod$6ac59d1159f140b69e6dc790f2807bf90f21a8f1\\m31_eac_dither_lane": {
+         "num_wires":         526,
+         "num_wire_bits":     734,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         565,
+         "num_cells_by_type": {
+            "$_AND_": 175,
+            "$_NAND_": 135,
+            "$_NOR_": 26,
+            "$_NOT_": 3,
+            "$_OR_": 25,
+            "$_XNOR_": 47,
+            "$_XOR_": 154
+         }
+      },
+      "$paramod$72caf48f38b513538edba5c44cf2f4e7d2f838af\\m31_eac_dither_lane": {
+         "num_wires":         808,
+         "num_wire_bits":     986,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         848,
+         "num_cells_by_type": {
+            "$_AND_": 188,
+            "$_MUX_": 1,
+            "$_NAND_": 230,
+            "$_NOR_": 39,
+            "$_NOT_": 2,
+            "$_OR_": 70,
+            "$_XNOR_": 106,
+            "$_XOR_": 212
+         }
+      },
+      "$paramod$8140ff22d42927711fd9e676f27cf2e752576a3b\\m31_eac_dither_lane": {
+         "num_wires":         726,
+         "num_wire_bits":     934,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         765,
+         "num_cells_by_type": {
+            "$_AND_": 185,
+            "$_NAND_": 208,
+            "$_NOR_": 44,
+            "$_NOT_": 4,
+            "$_OR_": 35,
+            "$_XNOR_": 74,
+            "$_XOR_": 215
+         }
+      },
+      "$paramod$8163360b0d4dc18a18fcfec53739e57f768b8263\\m31_eac_dither_lane": {
+         "num_wires":         297,
+         "num_wire_bits":     505,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         336,
+         "num_cells_by_type": {
+            "$_AND_": 127,
+            "$_NAND_": 94,
+            "$_NOR_": 3,
+            "$_NOT_": 1,
+            "$_OR_": 11,
+            "$_XNOR_": 12,
+            "$_XOR_": 88
+         }
+      },
+      "$paramod$819e848b68a4c17910f88ac5d5198760ffcfdc00\\m31_eac_dither_lane": {
+         "num_wires":         717,
+         "num_wire_bits":     925,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         756,
+         "num_cells_by_type": {
+            "$_AND_": 188,
+            "$_MUX_": 1,
+            "$_NAND_": 202,
+            "$_NOR_": 37,
+            "$_NOT_": 3,
+            "$_OR_": 36,
+            "$_XNOR_": 74,
+            "$_XOR_": 215
+         }
+      },
+      "$paramod$9a0ea237898fb0142ecd30253e5de27aa75fd8a1\\m31_eac_dither_lane": {
+         "num_wires":         558,
+         "num_wire_bits":     766,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         597,
+         "num_cells_by_type": {
+            "$_AND_": 180,
+            "$_NAND_": 153,
+            "$_NOR_": 13,
+            "$_NOT_": 2,
+            "$_OR_": 23,
+            "$_XNOR_": 34,
+            "$_XOR_": 192
+         }
+      },
+      "$paramod$9dee8d4c98b7ab2009a36ff63ef4944247ff3ac2\\m31_eac_dither_lane": {
+         "num_wires":         730,
+         "num_wire_bits":     908,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         770,
+         "num_cells_by_type": {
+            "$_AND_": 133,
+            "$_NAND_": 230,
+            "$_NOR_": 14,
+            "$_NOT_": 3,
+            "$_OR_": 97,
+            "$_XNOR_": 106,
+            "$_XOR_": 187
+         }
+      },
+      "$paramod$a24462c9d24832a2cf95da5e460981a76a2aaba1\\m31_eac_dither_lane": {
+         "num_wires":         561,
+         "num_wire_bits":     739,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         601,
+         "num_cells_by_type": {
+            "$_AND_": 173,
+            "$_NAND_": 157,
+            "$_NOR_": 13,
+            "$_NOT_": 2,
+            "$_OR_": 33,
+            "$_XNOR_": 36,
+            "$_XOR_": 187
+         }
+      },
+      "$paramod$be12af72604f088b7d01c1e86f5f8278fb893c0d\\m31_eac_dither_lane": {
+         "num_wires":         290,
+         "num_wire_bits":     468,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         330,
+         "num_cells_by_type": {
+            "$_AND_": 121,
+            "$_NAND_": 98,
+            "$_NOR_": 1,
+            "$_NOT_": 2,
+            "$_OR_": 11,
+            "$_XNOR_": 12,
+            "$_XOR_": 85
+         }
+      },
+      "$paramod$bebc15951708286cd6bd096c910c224eb58a4461\\m31_eac_dither_lane": {
+         "num_wires":         728,
+         "num_wire_bits":     906,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         768,
+         "num_cells_by_type": {
+            "$_AND_": 132,
+            "$_NAND_": 234,
+            "$_NOR_": 14,
+            "$_NOT_": 4,
+            "$_OR_": 95,
+            "$_XNOR_": 104,
+            "$_XOR_": 185
+         }
+      },
+      "$paramod$c161b1f325414339035433c451a291b32561f5c9\\m31_eac_dither_lane": {
+         "num_wires":         69,
+         "num_wire_bits":     338,
+         "num_pub_wires":     10,
+         "num_pub_wire_bits": 279,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         106,
+         "num_cells_by_type": {
+            "$_AND_": 89,
+            "$_NAND_": 1,
+            "$_NOR_": 1,
+            "$_XOR_": 15
+         }
+      },
+      "$paramod$c93548a2823ee8c5773ccd501708fbe5f6db17a7\\m31_eac_dither_lane": {
+         "num_wires":         563,
+         "num_wire_bits":     771,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         602,
+         "num_cells_by_type": {
+            "$_AND_": 183,
+            "$_NAND_": 152,
+            "$_NOR_": 11,
+            "$_NOT_": 1,
+            "$_OR_": 28,
+            "$_XNOR_": 36,
+            "$_XOR_": 191
+         }
+      },
+      "$paramod$e161956a29dfc84f321e4dcaa297abf7c0ba6230\\m31_eac_dither_lane": {
+         "num_wires":         712,
+         "num_wire_bits":     890,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         752,
+         "num_cells_by_type": {
+            "$_AND_": 189,
+            "$_MUX_": 1,
+            "$_NAND_": 196,
+            "$_NOR_": 37,
+            "$_NOT_": 2,
+            "$_OR_": 38,
+            "$_XNOR_": 74,
+            "$_XOR_": 215
+         }
+      },
+      "$paramod$e430265e5b55be98da8be9db2d7eed449b99ea06\\m31_eac_dither_lane": {
+         "num_wires":         987,
+         "num_wire_bits":     1165,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1027,
+         "num_cells_by_type": {
+            "$_AND_": 190,
+            "$_NAND_": 369,
+            "$_NOR_": 15,
+            "$_NOT_": 9,
+            "$_OR_": 73,
+            "$_XNOR_": 79,
+            "$_XOR_": 292
+         }
+      },
+      "$paramod$e820944c8a31a9d3fb2c6701a6afd7a6919743bf\\m31_eac_dither_lane": {
+         "num_wires":         724,
+         "num_wire_bits":     902,
+         "num_pub_wires":     7,
+         "num_pub_wire_bits": 185,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         764,
+         "num_cells_by_type": {
+            "$_AND_": 186,
+            "$_NAND_": 214,
+            "$_NOR_": 39,
+            "$_NOT_": 3,
+            "$_OR_": 27,
+            "$_XNOR_": 65,
+            "$_XOR_": 230
+         }
+      },
+      "$paramod$f18f8310bb2267a01f81ff8fb61bb8e8b340b992\\m31_eac_dither_lane": {
+         "num_wires":         725,
+         "num_wire_bits":     933,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         764,
+         "num_cells_by_type": {
+            "$_AND_": 181,
+            "$_NAND_": 220,
+            "$_NOR_": 42,
+            "$_NOT_": 1,
+            "$_OR_": 24,
+            "$_XNOR_": 64,
+            "$_XOR_": 232
+         }
+      },
+      "$paramod$f4fe1b3962843f7c7629affa313f0657b4923ef8\\m31_eac_dither_lane": {
+         "num_wires":         298,
+         "num_wire_bits":     506,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         337,
+         "num_cells_by_type": {
+            "$_AND_": 127,
+            "$_NAND_": 92,
+            "$_NOR_": 3,
+            "$_OR_": 18,
+            "$_XNOR_": 17,
+            "$_XOR_": 80
+         }
+      },
+      "$paramod$fc00c6fc604b5d412772da1238063a58458a0e09\\m31_eac_dither_lane": {
+         "num_wires":         301,
+         "num_wire_bits":     509,
+         "num_pub_wires":     8,
+         "num_pub_wire_bits": 216,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         340,
+         "num_cells_by_type": {
+            "$_AND_": 130,
+            "$_NAND_": 91,
+            "$_NOR_": 3,
+            "$_OR_": 15,
+            "$_XNOR_": 14,
+            "$_XOR_": 87
+         }
+      },
+      "$paramod\\bpe_folded_unit\\W_IN=s32'00000000000000000000000000010000": {
+         "num_wires":         352,
+         "num_wire_bits":     474,
+         "num_pub_wires":     11,
+         "num_pub_wire_bits": 103,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         403,
+         "num_cells_by_type": {
+            "$_AND_": 58,
+            "$_DFF_PN0_": 32,
+            "$_MUX_": 30,
+            "$_NAND_": 71,
+            "$_NOR_": 6,
+            "$_NOT_": 31,
+            "$_OR_": 70,
+            "$_XNOR_": 47,
+            "$_XOR_": 58
+         }
+      },
+      "\\rht_pidq_encoder": {
+         "num_wires":         2700,
+         "num_wire_bits":     6047,
+         "num_pub_wires":     108,
+         "num_pub_wire_bits": 3359,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         2958,
+         "num_cells_by_type": {
+            "$_AND_": 480,
+            "$_DFF_PN0_": 220,
+            "$_DFF_PN1_": 2,
+            "$_NAND_": 1504,
+            "$_NOT_": 32,
+            "$_OR_": 320,
+            "$_XNOR_": 64,
+            "$_XOR_": 288,
+            "$paramod$0d3e9576d7aead746bff52d660d3416ebce46a97\\m31_eac_dither_lane": 1,
+            "$paramod$1069c89ec35c0ef0c6af6f5d39ab845cf45dc655\\m31_eac_dither_lane": 1,
+            "$paramod$22d80b4a947ea9407c879f2e8afc1e3ba38395ee\\m31_eac_dither_lane": 1,
+            "$paramod$2dab543d69a37257537f82f0837aa03d8d0dbf09\\m31_eac_dither_lane": 1,
+            "$paramod$327f913e43a5ca3b1f0983cc28e8b94c2bfdd6c0\\m31_eac_dither_lane": 1,
+            "$paramod$34815093fdc6b67656474f9a46b9aae43f130b90\\m31_eac_dither_lane": 1,
+            "$paramod$437b5c5e2314e85fccd588d40ade4e4ba14863ca\\m31_eac_dither_lane": 1,
+            "$paramod$43d069241ee583812dbf421abbb6e6a50e162a99\\m31_eac_dither_lane": 1,
+            "$paramod$44a24344856b76e75177af169ea34c5868a9b8e1\\m31_eac_dither_lane": 1,
+            "$paramod$4c2c658d2dc22a110ff3de5dcbca3fe7a280af9b\\m31_eac_dither_lane": 1,
+            "$paramod$5224204cf66afc5f0cf7bdce5ff291931dda744a\\m31_eac_dither_lane": 1,
+            "$paramod$5e0d09e99a2541543de5b4afbdfecf2b68306431\\m31_eac_dither_lane": 1,
+            "$paramod$6053fe8c9d382efb92049137cb3dfd1b47cffb06\\m31_eac_dither_lane": 1,
+            "$paramod$68d1375437c7ce0022e0a0e5109a80d39bbac5a8\\m31_eac_dither_lane": 1,
+            "$paramod$6ac59d1159f140b69e6dc790f2807bf90f21a8f1\\m31_eac_dither_lane": 1,
+            "$paramod$72caf48f38b513538edba5c44cf2f4e7d2f838af\\m31_eac_dither_lane": 1,
+            "$paramod$8140ff22d42927711fd9e676f27cf2e752576a3b\\m31_eac_dither_lane": 1,
+            "$paramod$8163360b0d4dc18a18fcfec53739e57f768b8263\\m31_eac_dither_lane": 1,
+            "$paramod$819e848b68a4c17910f88ac5d5198760ffcfdc00\\m31_eac_dither_lane": 1,
+            "$paramod$9a0ea237898fb0142ecd30253e5de27aa75fd8a1\\m31_eac_dither_lane": 1,
+            "$paramod$9dee8d4c98b7ab2009a36ff63ef4944247ff3ac2\\m31_eac_dither_lane": 1,
+            "$paramod$a24462c9d24832a2cf95da5e460981a76a2aaba1\\m31_eac_dither_lane": 1,
+            "$paramod$be12af72604f088b7d01c1e86f5f8278fb893c0d\\m31_eac_dither_lane": 1,
+            "$paramod$bebc15951708286cd6bd096c910c224eb58a4461\\m31_eac_dither_lane": 1,
+            "$paramod$c161b1f325414339035433c451a291b32561f5c9\\m31_eac_dither_lane": 1,
+            "$paramod$c93548a2823ee8c5773ccd501708fbe5f6db17a7\\m31_eac_dither_lane": 1,
+            "$paramod$e161956a29dfc84f321e4dcaa297abf7c0ba6230\\m31_eac_dither_lane": 1,
+            "$paramod$e430265e5b55be98da8be9db2d7eed449b99ea06\\m31_eac_dither_lane": 1,
+            "$paramod$e820944c8a31a9d3fb2c6701a6afd7a6919743bf\\m31_eac_dither_lane": 1,
+            "$paramod$f18f8310bb2267a01f81ff8fb61bb8e8b340b992\\m31_eac_dither_lane": 1,
+            "$paramod$f4fe1b3962843f7c7629affa313f0657b4923ef8\\m31_eac_dither_lane": 1,
+            "$paramod$fc00c6fc604b5d412772da1238063a58458a0e09\\m31_eac_dither_lane": 1,
+            "$paramod\\bpe_folded_unit\\W_IN=s32'00000000000000000000000000010000": 16
+         }
+      }
+   },
+      "design": {
+         "num_wires":         27785,
+         "num_wire_bits":     39321,
+         "num_pub_wires":     526,
+         "num_pub_wire_bits": 11486,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         30073,
+         "num_cells_by_type": {
+            "$_AND_": 6728,
+            "$_DFF_PN0_": 732,
+            "$_DFF_PN1_": 2,
+            "$_MUX_": 491,
+            "$_NAND_": 8504,
+            "$_NOR_": 704,
+            "$_NOT_": 606,
+            "$_OR_": 2662,
+            "$_XNOR_": 2524,
+            "$_XOR_": 7120
+         }
+      }
+}
+

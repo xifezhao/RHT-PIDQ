@@ -1,0 +1,43 @@
+# Theorem 1 Monte Carlo, l3-Flatness, Hardware Bit-Exactness & Cascade Verification
+seed: 20260401
+delta_hoeff: 0.01
+output_dir: results/theory
+
+# Fig. 2 (fig:math_variance_verification)
+variance_vs_dim:
+  dimensions: [64, 128, 256, 512, 1024, 2048, 4096]
+  bit_widths: [2, 3, 4]
+  num_trials: 100000
+  batch_size: 2048
+  distribution: heavy_tailed_student_t
+  student_t_df: 3.0
+
+variance_vs_bits:
+  dimensions: [128, 512, 2048]
+  bit_widths: [2, 3, 4, 5, 6, 8]
+  num_trials: 100000
+  batch_size: 2048
+  distribution: heavy_tailed_student_t
+  student_t_df: 3.0
+
+# Bit-exact M31 EAC dither & folded FWHT verification (Theorem 3 / Sec IV)
+hardware_bitexact:
+  dimensions: [128, 1024, 4096]
+  bit_widths: [2, 3, 4]
+  w_dith: 31
+  w_in: 16
+  num_trials: 4096
+
+# Multi-layer cascade unbiasedness & recursive variance bound (Sec V)
+cascade:
+  dimension: 512
+  depths: [1, 2, 4, 8, 16]
+  bit_width: 4
+  num_trials: 2000
+
+# Side-information overhead table (Table I)
+side_information:
+  dimensions: [128, 256, 512, 1024, 2048, 4096]
+  b_norm_bits: 16
+  b_seed_bits: 64
+  ref_bit_width: 4

@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-25T17:34:31.802709+00:00",
+    "seed": 20260401,
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "records": [
+    {
+      "d": 128,
+      "bit_bits": 2,
+      "max_dither_abs_err": 8.449962951573298e-10,
+      "max_dither_err_over_delta": 2.3283009101233046e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0005922286422097578,
+      "bilinear_dedither_max_err": 1.7763568394002505e-14
+    },
+    {
+      "d": 128,
+      "bit_bits": 3,
+      "max_dither_abs_err": 3.793160230358694e-10,
+      "max_dither_err_over_delta": 2.328305452142936e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0006102641233649564,
+      "bilinear_dedither_max_err": 7.105427357601002e-15
+    },
+    {
+      "d": 128,
+      "bit_bits": 4,
+      "max_dither_abs_err": 1.7481710523625793e-10,
+      "max_dither_err_over_delta": 2.3283024312705412e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0006635885321412127,
+      "bilinear_dedither_max_err": 5.329070518200751e-15
+    },
+    {
+      "d": 1024,
+      "bit_bits": 2,
+      "max_dither_abs_err": 8.19183165745585e-10,
+      "max_dither_err_over_delta": 2.3283064365386963e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0008527135363793903,
+      "bilinear_dedither_max_err": 1.2789769243681803e-13
+    },
+    {
+      "d": 1024,
+      "bit_bits": 3,
+      "max_dither_abs_err": 3.530090664227714e-10,
+      "max_dither_err_over_delta": 2.3283062359413397e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0008815795338530386,
+      "bilinear_dedither_max_err": 4.263256414560601e-14
+    },
+    {
+      "d": 1024,
+      "bit_bits": 4,
+      "max_dither_abs_err": 1.6439272165769125e-10,
+      "max_dither_err_over_delta": 2.3283060110337567e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0008176944432716216,
+      "bilinear_dedither_max_err": 2.1316282072803006e-14
+    },
+    {
+      "d": 4096,
+      "bit_bits": 2,
+      "max_dither_abs_err": 8.403098217257821e-10,
+      "max_dither_err_over_delta": 2.3283067588654614e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0009978513357240537,
+      "bilinear_dedither_max_err": 4.831690603168681e-13
+    },
+    {
+      "d": 4096,
+      "bit_bits": 3,
+      "max_dither_abs_err": 3.5953950927591904e-10,
+      "max_dither_err_over_delta": 2.328306624315354e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0011018264378537257,
+      "bilinear_dedither_max_err": 8.526512829121202e-14
+    },
+    {
+      "d": 4096,
+      "bit_bits": 4,
+      "max_dither_abs_err": 1.6830947746626634e-10,
+      "max_dither_err_over_delta": 2.3283060446375211e-10,
+      "thm3_bound_over_delta": 9.31322574832319e-10,
+      "thm3_satisfied": true,
+      "folded_fwht_max_err": 0.0009509752659886406,
+      "bilinear_dedither_max_err": 5.684341886080802e-14
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+   "creator": "Yosys 0.33 (git sha1 2584903a060)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\baseline_det_int": {
+         "num_wires":         132,
+         "num_wire_bits":     2562,
+         "num_pub_wires":     132,
+         "num_pub_wire_bits": 2562,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         256,
+         "num_cells_by_type": {
+            "$_DFF_PN0_": 256
+         }
+      }
+   },
+      "design": {
+         "num_wires":         132,
+         "num_wire_bits":     2562,
+         "num_pub_wires":     132,
+         "num_pub_wire_bits": 2562,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         256,
+         "num_cells_by_type": {
+            "$_DFF_PN0_": 256
+         }
+      }
+}
+

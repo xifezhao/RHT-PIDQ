@@ -1,0 +1,36 @@
+# Google Colab CLI Job Orchestration Specification
+session_name: rht-pidq-exp
+default_gpu: A100
+remote_workdir: /content/rht_pidq_experiments
+
+jobs:
+  - name: theory_verification
+    script: scripts/01_run_theory_verification.py
+    config: configs/theory_mc.yaml
+    recommended_gpu: T4
+    estimated_minutes: 8
+  - name: gemm_nmse
+    script: scripts/02_run_gemm_nmse.py
+    config: configs/gemm_nmse.yaml
+    recommended_gpu: T4
+    estimated_minutes: 4
+  - name: vision_benchmarks
+    script: scripts/03_run_vision_benchmarks.py
+    config: configs/vision_eval.yaml
+    recommended_gpu: L4
+    estimated_minutes: 40
+  - name: llm_benchmarks
+    script: scripts/04_run_llm_benchmarks.py
+    config: configs/llm_eval.yaml
+    recommended_gpu: A100
+    estimated_minutes: 110
+  - name: fault_injection
+    script: scripts/05_run_fault_injection.py
+    config: configs/fault_injection.yaml
+    recommended_gpu: A100
+    estimated_minutes: 35
+  - name: rtl_synthesis
+    script: scripts/06_run_rtl_synthesis.py
+    config: null
+    recommended_gpu: T4
+    estimated_minutes: 15

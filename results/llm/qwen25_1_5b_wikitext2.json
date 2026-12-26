@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-26T04:27:06.589081+00:00",
+    "seed": [
+      20260401
+    ],
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "model_key": "qwen25_1_5b",
+  "hf_id": "Qwen/Qwen2.5-1.5B",
+  "context_length": 2048,
+  "elapsed_sec": 1639.33,
+  "results": [
+    {
+      "scheme": "fp16",
+      "bit_bits": 16,
+      "wikitext2_ppl_mean": 9.277701844430744,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        9.277701844430744
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 17480.905029925045,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        17480.905029925045
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 171381.61586758326,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        171381.61586758326
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 18.23860061601511,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        18.23860061601511
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 18.502384645112294,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        18.502384645112294
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 3082443.0509737465,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        3082443.0509737465
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 7501958.5025261855,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        7501958.5025261855
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 124916.05734507486,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        124916.05734507486
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 130397.22371043172,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        130397.22371043172
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    }
+  ]
+}

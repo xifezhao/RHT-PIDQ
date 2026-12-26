@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-26T05:59:48.563586+00:00",
+    "seed": [
+      20260401
+    ],
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "bit_width": 4,
+  "hf_id": "Qwen/Qwen2.5-1.5B",
+  "results": [
+    {
+      "scheme": "det_int",
+      "ber": 0.0,
+      "ppl_mean": 18016.264004909925,
+      "ppl_std": 0.0,
+      "per_seed": [
+        18016.264004909925
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "ber": 1e-06,
+      "ppl_mean": 16647.65203448424,
+      "ppl_std": 0.0,
+      "per_seed": [
+        16647.65203448424
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "ber": 1e-05,
+      "ppl_mean": 15836.167635878854,
+      "ppl_std": 0.0,
+      "per_seed": [
+        15836.167635878854
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "ber": 0.0001,
+      "ppl_mean": 48078.18117144638,
+      "ppl_std": 0.0,
+      "per_seed": [
+        48078.18117144638
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "ber": 0.0005,
+      "ppl_mean": 398665.76878071943,
+      "ppl_std": 0.0,
+      "per_seed": [
+        398665.76878071943
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "ber": 0.001,
+      "ppl_mean": 1043347.866997887,
+      "ppl_std": 0.0,
+      "per_seed": [
+        1043347.866997887
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "ber": 0.005,
+      "ppl_mean": 13485070.651589053,
+      "ppl_std": 0.0,
+      "per_seed": [
+        13485070.651589053
+      ]
+    },
+    {
+      "scheme": "det_int",
+      "ber": 0.01,
+      "ppl_mean": 28393963.726425663,
+      "ppl_std": 0.0,
+      "per_seed": [
+        28393963.726425663
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 0.0,
+      "ppl_mean": 149298.73558010045,
+      "ppl_std": 0.0,
+      "per_seed": [
+        149298.73558010045
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 1e-06,
+      "ppl_mean": 162721.9279474522,
+      "ppl_std": 0.0,
+      "per_seed": [
+        162721.9279474522
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 1e-05,
+      "ppl_mean": 160570.87718461922,
+      "ppl_std": 0.0,
+      "per_seed": [
+        160570.87718461922
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 0.0001,
+      "ppl_mean": 175014.07935872782,
+      "ppl_std": 0.0,
+      "per_seed": [
+        175014.07935872782
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 0.0005,
+      "ppl_mean": 464285.3446482091,
+      "ppl_std": 0.0,
+      "per_seed": [
+        464285.3446482091
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 0.001,
+      "ppl_mean": 792408.606959677,
+      "ppl_std": 0.0,
+      "per_seed": [
+        792408.606959677
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 0.005,
+      "ppl_mean": 12507381.379443003,
+      "ppl_std": 0.0,
+      "per_seed": [
+        12507381.379443003
+      ]
+    },
+    {
+      "scheme": "full_prng",
+      "ber": 0.01,
+      "ppl_mean": 29445760.815095525,
+      "ppl_std": 0.0,
+      "per_seed": [
+        29445760.815095525
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 0.0,
+      "ppl_mean": 15.863378771310702,
+      "ppl_std": 0.0,
+      "per_seed": [
+        15.863378771310702
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 1e-06,
+      "ppl_mean": 15.971753885600863,
+      "ppl_std": 0.0,
+      "per_seed": [
+        15.971753885600863
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 1e-05,
+      "ppl_mean": 15.91684626738626,
+      "ppl_std": 0.0,
+      "per_seed": [
+        15.91684626738626
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 0.0001,
+      "ppl_mean": 17.73265428912244,
+      "ppl_std": 0.0,
+      "per_seed": [
+        17.73265428912244
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 0.0005,
+      "ppl_mean": 35.17645413491392,
+      "ppl_std": 0.0,
+      "per_seed": [
+        35.17645413491392
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 0.001,
+      "ppl_mean": 129.95773930036458,
+      "ppl_std": 0.0,
+      "per_seed": [
+        129.95773930036458
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 0.005,
+      "ppl_mean": 426417.6659874409,
+      "ppl_std": 0.0,
+      "per_seed": [
+        426417.6659874409
+      ]
+    },
+    {
+      "scheme": "drive2",
+      "ber": 0.01,
+      "ppl_mean": 2222056.278708853,
+      "ppl_std": 0.0,
+      "per_seed": [
+        2222056.278708853
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 0.0,
+      "ppl_mean": 16.198901987925478,
+      "ppl_std": 0.0,
+      "per_seed": [
+        16.198901987925478
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 1e-06,
+      "ppl_mean": 15.986006305986969,
+      "ppl_std": 0.0,
+      "per_seed": [
+        15.986006305986969
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 1e-05,
+      "ppl_mean": 16.29474967902178,
+      "ppl_std": 0.0,
+      "per_seed": [
+        16.29474967902178
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 0.0001,
+      "ppl_mean": 18.256244574885486,
+      "ppl_std": 0.0,
+      "per_seed": [
+        18.256244574885486
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 0.0005,
+      "ppl_mean": 35.86405417794563,
+      "ppl_std": 0.0,
+      "per_seed": [
+        35.86405417794563
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 0.001,
+      "ppl_mean": 142.28409815445204,
+      "ppl_std": 0.0,
+      "per_seed": [
+        142.28409815445204
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 0.005,
+      "ppl_mean": 494315.79188596335,
+      "ppl_std": 0.0,
+      "per_seed": [
+        494315.79188596335
+      ]
+    },
+    {
+      "scheme": "rht_pidq",
+      "ber": 0.01,
+      "ppl_mean": 2084727.2854197472,
+      "ppl_std": 0.0,
+      "per_seed": [
+        2084727.2854197472
+      ]
+    }
+  ]
+}

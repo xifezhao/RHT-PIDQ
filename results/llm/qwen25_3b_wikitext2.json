@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-26T05:20:41.987930+00:00",
+    "seed": [
+      20260401
+    ],
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "model_key": "qwen25_3b",
+  "hf_id": "Qwen/Qwen2.5-3B",
+  "context_length": 2048,
+  "elapsed_sec": 2640.1,
+  "results": [
+    {
+      "scheme": "fp16",
+      "bit_bits": 16,
+      "wikitext2_ppl_mean": 8.055457164814177,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        8.055457164814177
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 53805.25875411,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        53805.25875411
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": Infinity,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        Infinity
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 6941.742034452715,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        6941.742034452715
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 4,
+      "wikitext2_ppl_mean": 6749.419981296124,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        6749.419981296124
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "det_int",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 4723798.493872543,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        4723798.493872543
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "full_prng",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": Infinity,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        Infinity
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "drive2",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 95070310.89386623,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        95070310.89386623
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    },
+    {
+      "scheme": "rht_pidq",
+      "bit_bits": 3,
+      "wikitext2_ppl_mean": 120603077.29185495,
+      "wikitext2_ppl_std": 0.0,
+      "per_seed_ppl": [
+        120603077.29185495
+      ],
+      "mmlu": null,
+      "gsm8k": null
+    }
+  ]
+}

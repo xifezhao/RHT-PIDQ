@@ -1,0 +1,1328 @@
+{
+   "creator": "Yosys 0.33 (git sha1 2584903a060)",
+   "invocation": "stat -json ",
+   "modules": {
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00000011001110001101011010000010": {
+         "num_wires":         52,
+         "num_wire_bits":     145,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         110,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 20,
+            "$_DFF_PN1_": 12,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 12,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00000110100001111101001010110001": {
+         "num_wires":         54,
+         "num_wire_bits":     147,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         112,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 18,
+            "$_DFF_PN1_": 14,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 14,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00001011111010011010100000011111": {
+         "num_wires":         56,
+         "num_wire_bits":     149,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         114,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 16,
+            "$_DFF_PN1_": 16,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 16,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00001101011101001010010001001010": {
+         "num_wires":         53,
+         "num_wire_bits":     146,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         111,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 19,
+            "$_DFF_PN1_": 13,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 13,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00010010111111110000100010111010": {
+         "num_wires":         56,
+         "num_wire_bits":     149,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         114,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 16,
+            "$_DFF_PN1_": 16,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 16,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00010100010010100000010011101001": {
+         "num_wires":         51,
+         "num_wire_bits":     144,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         109,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 21,
+            "$_DFF_PN1_": 11,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 11,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00011001101011011101101001010111": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00011111110110010000000100010100": {
+         "num_wires":         53,
+         "num_wire_bits":     146,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         111,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 19,
+            "$_DFF_PN1_": 13,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 13,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00100011000100100100011110000000": {
+         "num_wires":         50,
+         "num_wire_bits":     143,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         108,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 22,
+            "$_DFF_PN1_": 10,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 10,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00100110011000010100001110101111": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00101001111011000011111111011010": {
+         "num_wires":         59,
+         "num_wire_bits":     152,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         117,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 13,
+            "$_DFF_PN1_": 19,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 19,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00101101010011100001010101001000": {
+         "num_wires":         53,
+         "num_wire_bits":     146,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         111,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 19,
+            "$_DFF_PN1_": 13,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 13,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00110000110000111010000001111001": {
+         "num_wires":         53,
+         "num_wire_bits":     146,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         111,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 19,
+            "$_DFF_PN1_": 13,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 13,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00110010110101100111100110111000": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00110100001001010111010111100111": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'00111111101100000111001000010010": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01000000101010011100100111110100": {
+         "num_wires":         54,
+         "num_wire_bits":     147,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         112,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 18,
+            "$_DFF_PN1_": 14,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 14,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01000011010001111111010010000110": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01001010001101001100011000100011": {
+         "num_wires":         53,
+         "num_wire_bits":     146,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         111,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 19,
+            "$_DFF_PN1_": 13,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 13,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01001111100101101001101110010001": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01010001000010100010011010111110": {
+         "num_wires":         54,
+         "num_wire_bits":     147,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         112,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 18,
+            "$_DFF_PN1_": 14,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 14,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01010110011011011111110000101100": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01011001111110001111100001011011": {
+         "num_wires":         59,
+         "num_wire_bits":     152,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         117,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 13,
+            "$_DFF_PN1_": 19,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 19,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01011101010110101100110111001001": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01100000100000110011101011110010": {
+         "num_wires":         54,
+         "num_wire_bits":     147,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         112,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 18,
+            "$_DFF_PN1_": 14,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 14,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01100011001000010110010110000100": {
+         "num_wires":         52,
+         "num_wire_bits":     145,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         110,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 20,
+            "$_DFF_PN1_": 12,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 12,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01101010000011100011011100100001": {
+         "num_wires":         54,
+         "num_wire_bits":     147,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         112,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 18,
+            "$_DFF_PN1_": 14,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 14,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01101101100111010011001101001100": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01110010111001011001011110111100": {
+         "num_wires":         59,
+         "num_wire_bits":     152,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         117,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 13,
+            "$_DFF_PN1_": 19,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 19,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01110100011100001001001111101011": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01110110010001110110110100101010": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'01111001110100100110100101011001": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10000010110010111100000100111011": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10000100010101101011110101100110": {
+         "num_wires":         56,
+         "num_wire_bits":     149,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         114,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 16,
+            "$_DFF_PN1_": 16,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 16,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10001111101001011011100110010101": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10010000100011111111001101110011": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10010011001011000001111000000101": {
+         "num_wires":         53,
+         "num_wire_bits":     146,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         111,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 19,
+            "$_DFF_PN1_": 13,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 13,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10010110101110110001101000110000": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10011010000110101110111110011110": {
+         "num_wires":         59,
+         "num_wire_bits":     152,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         117,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 13,
+            "$_DFF_PN1_": 19,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 19,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10011101011010011110101111001101": {
+         "num_wires":         60,
+         "num_wire_bits":     153,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         118,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 12,
+            "$_DFF_PN1_": 20,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 20,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10100000110011100101100011110110": {
+         "num_wires":         56,
+         "num_wire_bits":     149,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         114,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 16,
+            "$_DFF_PN1_": 16,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 16,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10100100001100000010111001100100": {
+         "num_wires":         52,
+         "num_wire_bits":     145,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         110,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 20,
+            "$_DFF_PN1_": 12,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 12,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10101100111000010000000000000001": {
+         "num_wires":         49,
+         "num_wire_bits":     142,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         107,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 23,
+            "$_DFF_PN1_": 9,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 9,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10101111101111110010101010010011": {
+         "num_wires":         60,
+         "num_wire_bits":     153,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         118,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 12,
+            "$_DFF_PN1_": 20,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 20,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10110011000001111000111100000011": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10110110100100101000101100101110": {
+         "num_wires":         56,
+         "num_wire_bits":     149,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         114,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 16,
+            "$_DFF_PN1_": 16,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 16,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10111001111000011000011101011101": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10111011111101000110000010011100": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'10111101010000110101110011001011": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11000001000101101101111100111111": {
+         "num_wires":         59,
+         "num_wire_bits":     152,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         117,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 13,
+            "$_DFF_PN1_": 19,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 19,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11000110011110001011010010101101": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11001001110001111011000011011000": {
+         "num_wires":         56,
+         "num_wire_bits":     149,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         114,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 16,
+            "$_DFF_PN1_": 16,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 16,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11010000110111010001000101110111": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11010100001111001110011011100101": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11011010001010000000110110100010": {
+         "num_wires":         53,
+         "num_wire_bits":     146,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         111,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 19,
+            "$_DFF_PN1_": 13,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 13,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11011111100010111110001100010000": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11100010111100000101000000111101": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11100100011111110100110001101000": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11101001101000010010000111010110": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11110000101101001000001001110101": {
+         "num_wires":         55,
+         "num_wire_bits":     148,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         113,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 17,
+            "$_DFF_PN1_": 15,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 15,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11110011010100101010110100000111": {
+         "num_wires":         57,
+         "num_wire_bits":     150,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         115,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 15,
+            "$_DFF_PN1_": 17,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 17,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11111010000000110111111010100000": {
+         "num_wires":         56,
+         "num_wire_bits":     149,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         114,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 16,
+            "$_DFF_PN1_": 16,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 16,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11111101100011100111101011001111": {
+         "num_wires":         62,
+         "num_wire_bits":     155,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         120,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 10,
+            "$_DFF_PN1_": 22,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 22,
+            "$_XOR_": 3
+         }
+      },
+      "$paramod\\galois_lfsr32\\INIT_SEED=32'11111111011001010101010000001110": {
+         "num_wires":         58,
+         "num_wire_bits":     151,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 67,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         116,
+         "num_cells_by_type": {
+            "$_AND_": 15,
+            "$_DFF_PN0_": 14,
+            "$_DFF_PN1_": 18,
+            "$_MUX_": 32,
+            "$_NOR_": 16,
+            "$_OR_": 18,
+            "$_XOR_": 3
+         }
+      },
+      "\\baseline_full_prng": {
+         "num_wires":         5286,
+         "num_wire_bits":     9731,
+         "num_pub_wires":     134,
+         "num_pub_wire_bits": 4387,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         5664,
+         "num_cells_by_type": {
+            "$_AND_": 960,
+            "$_DFF_PN0_": 256,
+            "$_NAND_": 2945,
+            "$_NOT_": 95,
+            "$_OR_": 640,
+            "$_XNOR_": 127,
+            "$_XOR_": 577,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00000011001110001101011010000010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00000110100001111101001010110001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00001011111010011010100000011111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00001101011101001010010001001010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00010010111111110000100010111010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00010100010010100000010011101001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00011001101011011101101001010111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00011111110110010000000100010100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00100011000100100100011110000000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00100110011000010100001110101111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00101001111011000011111111011010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00101101010011100001010101001000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00110000110000111010000001111001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00110010110101100111100110111000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00110100001001010111010111100111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'00111111101100000111001000010010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01000000101010011100100111110100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01000011010001111111010010000110": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01001010001101001100011000100011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01001111100101101001101110010001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01010001000010100010011010111110": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01010110011011011111110000101100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01011001111110001111100001011011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01011101010110101100110111001001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01100000100000110011101011110010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01100011001000010110010110000100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01101010000011100011011100100001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01101101100111010011001101001100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01110010111001011001011110111100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01110100011100001001001111101011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01110110010001110110110100101010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'01111001110100100110100101011001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10000010110010111100000100111011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10000100010101101011110101100110": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10001111101001011011100110010101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10010000100011111111001101110011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10010011001011000001111000000101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10010110101110110001101000110000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10011010000110101110111110011110": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10011101011010011110101111001101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10100000110011100101100011110110": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10100100001100000010111001100100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10101100111000010000000000000001": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10101111101111110010101010010011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10110011000001111000111100000011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10110110100100101000101100101110": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10111001111000011000011101011101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10111011111101000110000010011100": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'10111101010000110101110011001011": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11000001000101101101111100111111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11000110011110001011010010101101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11001001110001111011000011011000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11010000110111010001000101110111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11010100001111001110011011100101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11011010001010000000110110100010": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11011111100010111110001100010000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11100010111100000101000000111101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11100100011111110100110001101000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11101001101000010010000111010110": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11110000101101001000001001110101": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11110011010100101010110100000111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11111010000000110111111010100000": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11111101100011100111101011001111": 1,
+            "$paramod\\galois_lfsr32\\INIT_SEED=32'11111111011001010101010000001110": 1
+         }
+      }
+   },
+      "design": {
+         "num_wires":         8860,
+         "num_wire_bits":     19257,
+         "num_pub_wires":     454,
+         "num_pub_wire_bits": 8675,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         12886,
+         "num_cells_by_type": {
+            "$_AND_": 1920,
+            "$_DFF_PN0_": 1290,
+            "$_DFF_PN1_": 1014,
+            "$_MUX_": 2048,
+            "$_NAND_": 2945,
+            "$_NOR_": 1024,
+            "$_NOT_": 95,
+            "$_OR_": 1654,
+            "$_XNOR_": 127,
+            "$_XOR_": 769
+         }
+      }
+}
+
