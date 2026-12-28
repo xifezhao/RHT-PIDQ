@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-28T13:43:35.095906+00:00",
+    "seed": null,
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "vit_b16": [
+    {
+      "model": "vit_b16",
+      "bit_bits": 4,
+      "scheme": "rht_det",
+      "top1_mean": 85.53333333333335,
+      "top1_std": 0.2886751345948129,
+      "per_seed": [
+        85.7,
+        85.7,
+        85.2
+      ]
+    },
+    {
+      "model": "vit_b16",
+      "bit_bits": 3,
+      "scheme": "rht_det",
+      "top1_mean": 7.2,
+      "top1_std": 1.3453624047073711,
+      "per_seed": [
+        5.7,
+        8.3,
+        7.6
+      ]
+    },
+    {
+      "model": "vit_b16",
+      "bit_bits": 5,
+      "scheme": "rht_det",
+      "top1_mean": 87.89999999999999,
+      "top1_std": 0.26457513110646014,
+      "per_seed": [
+        87.6,
+        88.1,
+        88.0
+      ]
+    },
+    {
+      "model": "vit_b16",
+      "bit_bits": 6,
+      "scheme": "rht_det",
+      "top1_mean": 87.76666666666667,
+      "top1_std": 0.3214550253664298,
+      "per_seed": [
+        87.4,
+        87.9,
+        88.0
+      ]
+    }
+  ],
+  "resnet50": [
+    {
+      "model": "resnet50_all52",
+      "bit_bits": 6,
+      "scheme": "rht_det",
+      "top1_mean": 77.93333333333334,
+      "top1_std": 1.1015141094572218,
+      "per_seed": [
+        78.0,
+        76.8,
+        79.0
+      ]
+    },
+    {
+      "model": "resnet50_deep",
+      "bit_bits": 4,
+      "scheme": "rht_det",
+      "top1_mean": 53.76666666666667,
+      "top1_std": 1.6258331197676268,
+      "per_seed": [
+        53.2,
+        52.5,
+        55.6
+      ]
+    },
+    {
+      "model": "resnet50_deep",
+      "bit_bits": 3,
+      "scheme": "rht_det",
+      "top1_mean": 0.10000000000000002,
+      "top1_std": 0.1,
+      "per_seed": [
+        0.1,
+        0.0,
+        0.2
+      ]
+    }
+  ]
+}
