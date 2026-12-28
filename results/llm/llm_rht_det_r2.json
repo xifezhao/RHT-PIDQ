@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-28T14:02:54.143021+00:00",
+    "seed": null,
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "numpy_version": "2.4.6",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_gb": 14.56,
+        "compute_capability": "7.5"
+      }
+    ],
+    "git_commit": "unknown",
+    "git_dirty": null
+  },
+  "results": [
+    {
+      "model": "qwen25_1_5b",
+      "hf_id": "Qwen/Qwen2.5-1.5B",
+      "bit_bits": 4,
+      "scheme": "rht_det",
+      "wikitext2_ppl": 25.464258242467984,
+      "n_chunks": 32
+    },
+    {
+      "model": "qwen25_1_5b",
+      "hf_id": "Qwen/Qwen2.5-1.5B",
+      "bit_bits": 3,
+      "scheme": "rht_det",
+      "wikitext2_ppl": 464691.9226760603,
+      "n_chunks": 32
+    },
+    {
+      "model": "tinyllama_1_1b",
+      "hf_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "bit_bits": 4,
+      "scheme": "rht_det",
+      "wikitext2_ppl": 38.7880397325995,
+      "n_chunks": 32
+    },
+    {
+      "model": "tinyllama_1_1b",
+      "hf_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "bit_bits": 3,
+      "scheme": "rht_det",
+      "wikitext2_ppl": 30299.933409561883,
+      "n_chunks": 32
+    },
+    {
+      "model": "qwen25_3b",
+      "hf_id": "Qwen/Qwen2.5-3B",
+      "bit_bits": 4,
+      "scheme": "rht_det",
+      "wikitext2_ppl": 10528.239291978969,
+      "n_chunks": 32
+    },
+    {
+      "model": "qwen25_3b",
+      "hf_id": "Qwen/Qwen2.5-3B",
+      "bit_bits": 3,
+      "scheme": "rht_det",
+      "wikitext2_ppl": 960543.5558300182,
+      "n_chunks": 32
+    }
+  ]
+}
