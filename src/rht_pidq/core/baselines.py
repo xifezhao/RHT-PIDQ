@@ -5,6 +5,7 @@ Supported schemes:
 - 'det_int': Baseline 1 (Deterministic round-to-nearest uniform mid-rise, unrotated).
 - 'full_prng': Baseline 2 (Per-lane 32-bit Galois LFSR subtractive dithering, unrotated).
 - 'drive2': Baseline 3 (Two-stage cascaded RHT + deterministic uniform quantization).
+- 'rht_det': Ablation (Single-stage RHT + deterministic uniform quantization, no dither).
 - 'rht_pidq': Proposed (Single-stage RHT + F_{2^31-1} pairwise-independent dithering).
 """
 
@@ -107,6 +108,15 @@ def quantize_vector(
         _, _, delta = compute_hoeffding_params(x_pad, bit_bits, delta_hoeff)
         return _det_round_quantize(z, delta, bit_bits, fault_hook=fault_hook)
 
+    if scheme == "rht_det":
+        x_pad, _ = pad_to_pow2(x)
+        d = x_pad.shape[-1]
+        if signs1 is None:
+            signs1 = sample_rademacher(d, device=x.device, dtype=x.dtype, generator=generator)
+        z = rht_single_stage(x_pad, signs1, fixed_point=False)
+        _, _, delta = compute_hoeffding_params(x_pad, bit_bits, delta_hoeff)
+        return _det_round_quantize(z, delta, bit_bits, fault_hook=fault_hook)
+
     if scheme == "rht_pidq":
         work_dtype = torch.float64 if x.dtype == torch.float64 else torch.float32
         x_pad, _ = pad_to_pow2(x)
@@ -176,7 +186,7 @@ def quantize_matrix_product(
         assert acc is not None
         return acc
 
-    if scheme in ("drive2", "rht_pidq"):
+    if scheme in ("drive2", "rht_det", "rht_pidq"):
         a_pad, _ = pad_to_pow2(a)
         b_pad, _ = pad_to_pow2(b)
         d = a_pad.shape[-1]
